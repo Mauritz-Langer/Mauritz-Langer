@@ -18,7 +18,7 @@ Ich bin **Cloud & Full-Stack Engineer** mit Fokus auf **KI-Agenten und RAG auf A
 - 🔭 **Aktueller Fokus**: KI-Agenten, RAG-Systeme und Cloud-Architekturen auf AWS
 - 🏆 **Auszeichnung**: Masterarbeit mit dem Lorenz-Weegen-Preis 2026 der Westfälischen Hochschule ausgezeichnet (innovativste Abschlussarbeit am Campus Bocholt)
 - 🎓 **Ausbildung**: M.Sc. Informatik - Intelligente Systeme & B.A. Wirtschaftsinformatik
-- 💼 **Beruf**: Flender GmbH (Teamcenter, Java, AWS) und Mitgründer von [VAMIT UG](https://vam-it.com)
+- 💼 **Beruf**: IT Architect & Service Integrator bei der Flender GmbH (Teamcenter, AWS, Spring Boot) und Mitgründer von [VAMIT UG](https://vam-it.com)
 - 📍 **Standort**: Rhede, NRW
 
 ## 💻 Tech Stack
@@ -57,15 +57,16 @@ Hier sind die Technologien und Werkzeuge, die ich regelmäßig nutze:
 
 | Zeitraum | Rolle | Unternehmen | Tech Stack |
 | :--- | :--- | :--- | :--- |
-| **Aktuell** | **Mitgründer** | VAMIT UG | AWS Bedrock, RAG, KI-Agenten |
-| **02/2024 - Heute** | **IT Professional** | Flender GmbH | Java, AWS, Bedrock, Oracle, Teamcenter |
-| **01/2022 - 02/2024** | **Fachinformatiker** | Flender GmbH | C#, .NET, SQL |
-| **07/2020 - 01/2022** | **Ausbildung** | Flender GmbH | Python, REST API, Linux |
+| **10/2026 - Heute** | **IT Architect & Service Integrator** | Flender GmbH | Teamcenter, AWS Lambda, Bedrock, FastAPI, MCP |
+| **10/2026 - Heute** | **Co-Founder** | VAMIT | AWS Bedrock, RAG, KI-Agenten |
+| **02/2024 - 09/2026** | **IT-Professional** | Flender GmbH | Spring Boot, AWS Lambda, Angular, Teamcenter |
+| **01/2022 - 02/2024** | **Fachinformatiker Anwendungsentwicklung** | Flender GmbH | C#, .NET, SQL |
+| **07/2020 - 02/2024** | **Duales Studium Wirtschaftsinformatik** | Flender GmbH | Python, REST API, Linux |
 
 ## 🎓 Bildungsweg
 
-- **M.Sc. Informatik - Intelligente Systeme** _(09/2024 - 2026)_ @ Westfälische Hochschule, Masterarbeit zu einem Multi-Agenten-System für technische Zeichnungen (Vision-LLMs, AWS Bedrock, RAG), ausgezeichnet mit dem **Lorenz-Weegen-Preis 2026**
-- **B.A. Wirtschaftsinformatik** _(Abschluss 02/2024)_ @ Westfälische Hochschule
+- **M.Sc. Informatik - Intelligente Systeme** _(09/2024 - 08/2026, Note 1,0)_ @ Westfälische Hochschule, Masterarbeit zu einem Multi-Agenten-System für technische Zeichnungen (Vision-LLMs, AWS Bedrock, RAG), ausgezeichnet mit dem **Lorenz-Weegen-Preis 2026**
+- **B.A. Wirtschaftsinformatik** _(09/2020 - 02/2024, Note 1,4)_ @ Westfälische Hochschule
 
 ## 📊 GitHub Analytics
 
