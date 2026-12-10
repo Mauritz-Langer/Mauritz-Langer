@@ -2,7 +2,7 @@
 
 <div align="center">
   
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Full+Stack+Software+Engineer;M.Sc.+Student+Computer+Science;Web,+App+%26+DevOps+Architecture;Zukunft+gestalten+mit+Code)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Cloud+%26+Full-Stack+Engineer;KI-Agenten+%26+RAG+auf+AWS;M.Sc.+Informatik+%7C+Lorenz-Weegen-Preis+2026;Co-Founder+VAMIT)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mauritz-langer)
 [![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://mauritz-langer.de)
@@ -13,12 +13,13 @@
 
 ## 🚀 Über Mich
 
-Ich bin ein **Full Stack Software Engineer** mit einer Leidenschaft für **Web-, App- und DevOps-Architekturen**. Meine Expertise liegt in der Brücke zwischen technischer Exzellenz und geschäftlichem Mehrwert. Derzeit vertiefe ich mein Wissen im Masterstudium **Informatik - Intelligente Systeme**.
+Ich bin **Cloud & Full-Stack Engineer** mit Fokus auf **KI-Agenten und RAG auf AWS**. Ich baue cloud-native Software und KI-Funktionen für industrielle Engineering-Workflows, bei der Flender GmbH und mit meinem Unternehmen VAMIT.
 
-- 🔭 **Aktueller Fokus**: Performance-Optimierung von Datenbanken & Full-Stack Applikationen
-- 🎓 **Ausbildung**: M.Sc. Informatik Student & B.A. Wirtschaftsinformatiker
-- 💼 **Beruf**: IT Professional bei der Flender GmbH (Teamcenter, Java, AWS)
-- 📍 **Standort**: Deutschland
+- 🔭 **Aktueller Fokus**: KI-Agenten, RAG-Systeme und Cloud-Architekturen auf AWS
+- 🏆 **Auszeichnung**: Masterarbeit mit dem Lorenz-Weegen-Preis 2026 der Westfälischen Hochschule ausgezeichnet (innovativste Abschlussarbeit am Campus Bocholt)
+- 🎓 **Ausbildung**: M.Sc. Informatik - Intelligente Systeme & B.A. Wirtschaftsinformatik
+- 💼 **Beruf**: Flender GmbH (Teamcenter, Java, AWS) und Mitgründer von [VAMIT UG](https://vam-it.com)
+- 📍 **Standort**: Rhede, NRW
 
 ## 💻 Tech Stack
 
@@ -56,13 +57,14 @@ Hier sind die Technologien und Werkzeuge, die ich regelmäßig nutze:
 
 | Zeitraum | Rolle | Unternehmen | Tech Stack |
 | :--- | :--- | :--- | :--- |
-| **02/2024 - Heute** | **IT Professional** | Flender GmbH | Java, AWS, Oracle, Teamcenter |
+| **Aktuell** | **Mitgründer** | VAMIT UG | AWS Bedrock, RAG, KI-Agenten |
+| **02/2024 - Heute** | **IT Professional** | Flender GmbH | Java, AWS, Bedrock, Oracle, Teamcenter |
 | **01/2022 - 02/2024** | **Fachinformatiker** | Flender GmbH | C#, .NET, SQL |
 | **07/2020 - 01/2022** | **Ausbildung** | Flender GmbH | Python, REST API, Linux |
 
 ## 🎓 Bildungsweg
 
-- **M.Sc. Informatik - Intelligente Systeme** _(seit 09/2024)_ @ Westfälische Hochschule
+- **M.Sc. Informatik - Intelligente Systeme** _(09/2024 - 2026)_ @ Westfälische Hochschule, Masterarbeit zu einem Multi-Agenten-System für technische Zeichnungen (Vision-LLMs, AWS Bedrock, RAG), ausgezeichnet mit dem **Lorenz-Weegen-Preis 2026**
 - **B.A. Wirtschaftsinformatik** _(Abschluss 02/2024)_ @ Westfälische Hochschule
 
 ## 📊 GitHub Analytics
@@ -79,7 +81,7 @@ Hier sind die Technologien und Werkzeuge, die ich regelmäßig nutze:
 
 <div align="center">
 
-[![DrinkDoors](https://github-readme-stats.vercel.app/api/pin/?username=Mauritz-Langer&repo=Portfolio&theme=github_dark&hide_border=true&bg_color=0D1117)](https://github.com/Mauritz-Langer/Portfolio)
+[![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=Mauritz-Langer&repo=Portfolio&theme=github_dark&hide_border=true&bg_color=0D1117)](https://github.com/Mauritz-Langer/Portfolio)
 [![Wasserball Tabelle](https://github-readme-stats.vercel.app/api/pin/?username=Mauritz-Langer&repo=Wasserball-Tabelle&theme=github_dark&hide_border=true&bg_color=0D1117)](https://github.com/Mauritz-Langer/Wasserball-Tabelle)
 
 [![Thesis Template](https://github-readme-stats.vercel.app/api/pin/?username=Mauritz-Langer&repo=ThesisTemplate&theme=github_dark&hide_border=true&bg_color=0D1117)](https://github.com/Mauritz-Langer/ThesisTemplate)
